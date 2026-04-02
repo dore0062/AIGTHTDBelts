@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFamily revision="1.0" category="SBELTS" thumbnail="GT2-ISO13050.jpg" measuresystem="metric" name="GT2" desc="GT2:Single-sided synchronous belt (ISO 13050)" profile="single">
+  <Parameters>
+    <DisplayName src="fixed" dt="string" units="ul">GT2:Single-sided synchronous belt (ISO 13050)</DisplayName>
+    <Size src="table" dt="string" units="ul"/>
+    <Pitch src="fixed" dt="number" units="mm">2</Pitch>
+    <S src="fixed" dt="number" units="mm">0.555</S>
+    <ht src="fixed" dt="number" units="mm">0.75</ht>
+    <PitchOfst src="fixed" dt="number" units="mm">0.254</PitchOfst>
+    <beta src="fixed" dt="number" units="deg">20</beta>
+    <Height src="fixed" dt="number" units="mm" >1.38</Height>
+    <ra src="fixed" dt="number" units="mm" >0.15</ra>
+    <rr src="fixed" dt="number" units="mm" >0.2</rr>
+    <Width0 src="fixed" dt="number" units="mm">6</Width0>
+    <Width src="table" dt="number" units="mm" />
+    <Teeth src="table" dt="number" units="ul" />
+    <MaxFlexFq src="fixed" dt="number" units="Hz">80</MaxFlexFq>
+    <MaxSpeed src="fixed" dt="number" units="m/s">80</MaxSpeed>
+    <Weight src="fixed" dt="number" units="kg/m">0.004</Weight>
+    <Dpkmin src="fixed" dt="number" units="mm">7.64</Dpkmin>
+    <MaxTension src="fixed" dt="number" units="N">88</MaxTension>
+  </Parameters>
+  <Members>
+    <Member moniker="6-GT2-55" >
+      <Size>6GT2 x 110</Size>
+      <Width>6</Width>
+      <Teeth>55</Teeth>
+    </Member>
+    <Member moniker="6-GT2-60" >
+      <Size>6GT2 x 120</Size>
+      <Width>6</Width>
+      <Teeth>60</Teeth>
+    </Member>
+    <Member moniker="6-GT2-70" >
+      <Size>6GT2 x 140</Size>
+      <Width>6</Width>
+      <Teeth>70</Teeth>
+    </Member>
+    <Member moniker="6-GT2-75" >
+      <Size>6GT2 x 150</Size>
+      <Width>6</Width>
+      <Teeth>75</Teeth>
+    </Member>
+    <Member moniker="6-GT2-80" >
+      <Size>6GT2 x 160</Size>
+      <Width>6</Width>
+      <Teeth>80</Teeth>
+    </Member>
+    <Member moniker="6-GT2-85" >
+      <Size>6GT2 x 170</Size>
+      <Width>6</Width>
+      <Teeth>85</Teeth>
+    </Member>
+    <Member moniker="6-GT2-90" >
+      <Size>6GT2 x 180</Size>
+      <Width>6</Width>
+      <Teeth>90</Teeth>
+    </Member>
+    <Member moniker="6-GT2-95" >
+      <Size>6GT2 x 190</Size>
+      <Width>6</Width>
+      <Teeth>95</Teeth>
+    </Member>
+    <Member moniker="6-GT2-100" >
+      <Size>6GT2 x 200</Size>
+      <Width>6</Width>
+      <Teeth>100</Teeth>
+    </Member>
+    <Member moniker="6-GT2-105" >
+      <Size>6GT2 x 210</Size>
+      <Width>6</Width>
+      <Teeth>105</Teeth>
+    </Member>
+    <Member moniker="6-GT2-110" >
+      <Size>6GT2 x 220</Size>
+      <Width>6</Width>
+      <Teeth>110</Teeth>
+    </Member>
+    <Member moniker="6-GT2-115" >
+      <Size>6GT2 x 230</Size>
+      <Width>6</Width>
+      <Teeth>115</Teeth>
+    </Member>
+    <Member moniker="6-GT2-120" >
+      <Size>6GT2 x 240</Size>
+      <Width>6</Width>
+      <Teeth>120</Teeth>
+    </Member>
+    <Member moniker="6-GT2-125" >
+      <Size>6GT2 x 250</Size>
+      <Width>6</Width>
+      <Teeth>125</Teeth>
+    </Member>
+    <Member moniker="6-GT2-130" >
+      <Size>6GT2 x 260</Size>
+      <Width>6</Width>
+      <Teeth>130</Teeth>
+    </Member>
+    <Member moniker="6-GT2-140" >
+      <Size>6GT2 x 280</Size>
+      <Width>6</Width>
+      <Teeth>140</Teeth>
+    </Member>
+    <Member moniker="6-GT2-150" >
+      <Size>6GT2 x 300</Size>
+      <Width>6</Width>
+      <Teeth>150</Teeth>
+    </Member>
+    <Member moniker="6-GT2-160" >
+      <Size>6GT2 x 320</Size>
+      <Width>6</Width>
+      <Teeth>160</Teeth>
+    </Member>
+    <Member moniker="6-GT2-170" >
+      <Size>6GT2 x 340</Size>
+      <Width>6</Width>
+      <Teeth>170</Teeth>
+    </Member>
+    <Member moniker="6-GT2-175" >
+      <Size>6GT2 x 350</Size>
+      <Width>6</Width>
+      <Teeth>175</Teeth>
+    </Member>
+    <Member moniker="6-GT2-180" >
+      <Size>6GT2 x 360</Size>
+      <Width>6</Width>
+      <Teeth>180</Teeth>
+    </Member>
+    <Member moniker="6-GT2-190" >
+      <Size>6GT2 x 380</Size>
+      <Width>6</Width>
+      <Teeth>190</Teeth>
+    </Member>
+    <Member moniker="6-GT2-200" >
+      <Size>6GT2 x 400</Size>
+      <Width>6</Width>
+      <Teeth>200</Teeth>
+    </Member>
+    <Member moniker="6-GT2-210" >
+      <Size>6GT2 x 420</Size>
+      <Width>6</Width>
+      <Teeth>210</Teeth>
+    </Member>
+    <Member moniker="6-GT2-220" >
+      <Size>6GT2 x 440</Size>
+      <Width>6</Width>
+      <Teeth>220</Teeth>
+    </Member>
+    <Member moniker="6-GT2-230" >
+      <Size>6GT2 x 460</Size>
+      <Width>6</Width>
+      <Teeth>230</Teeth>
+    </Member>
+    <Member moniker="6-GT2-240" >
+      <Size>6GT2 x 480</Size>
+      <Width>6</Width>
+      <Teeth>240</Teeth>
+    </Member>
+    <Member moniker="6-GT2-250" >
+      <Size>6GT2 x 500</Size>
+      <Width>6</Width>
+      <Teeth>250</Teeth>
+    </Member>
+    <Member moniker="6-GT2-260" >
+      <Size>6GT2 x 520</Size>
+      <Width>6</Width>
+      <Teeth>260</Teeth>
+    </Member>
+    <Member moniker="6-GT2-270" >
+      <Size>6GT2 x 540</Size>
+      <Width>6</Width>
+      <Teeth>270</Teeth>
+    </Member>
+    <Member moniker="6-GT2-280" >
+      <Size>6GT2 x 560</Size>
+      <Width>6</Width>
+      <Teeth>280</Teeth>
+    </Member>
+    <Member moniker="6-GT2-290" >
+      <Size>6GT2 x 580</Size>
+      <Width>6</Width>
+      <Teeth>290</Teeth>
+    </Member>
+    <Member moniker="6-GT2-300" >
+      <Size>6GT2 x 600</Size>
+      <Width>6</Width>
+      <Teeth>300</Teeth>
+    </Member>
+    <Member moniker="6-GT2-310" >
+      <Size>6GT2 x 620</Size>
+      <Width>6</Width>
+      <Teeth>310</Teeth>
+    </Member>
+    <Member moniker="6-GT2-320" >
+      <Size>6GT2 x 640</Size>
+      <Width>6</Width>
+      <Teeth>320</Teeth>
+    </Member>
+    <Member moniker="6-GT2-330" >
+      <Size>6GT2 x 660</Size>
+      <Width>6</Width>
+      <Teeth>330</Teeth>
+    </Member>
+    <Member moniker="6-GT2-340" >
+      <Size>6GT2 x 680</Size>
+      <Width>6</Width>
+      <Teeth>340</Teeth>
+    </Member>
+    <Member moniker="6-GT2-350" >
+      <Size>6GT2 x 700</Size>
+      <Width>6</Width>
+      <Teeth>350</Teeth>
+    </Member>
+    <Member moniker="6-GT2-360" >
+      <Size>6GT2 x 720</Size>
+      <Width>6</Width>
+      <Teeth>360</Teeth>
+    </Member>
+    <Member moniker="6-GT2-370" >
+      <Size>6GT2 x 740</Size>
+      <Width>6</Width>
+      <Teeth>370</Teeth>
+    </Member>
+    <Member moniker="6-GT2-380" >
+      <Size>6GT2 x 760</Size>
+      <Width>6</Width>
+      <Teeth>380</Teeth>
+    </Member>
+    <Member moniker="6-GT2-390" >
+      <Size>6GT2 x 780</Size>
+      <Width>6</Width>
+      <Teeth>390</Teeth>
+    </Member>
+    <Member moniker="6-GT2-400" >
+      <Size>6GT2 x 800</Size>
+      <Width>6</Width>
+      <Teeth>400</Teeth>
+    </Member>
+    <Member moniker="6-GT2-410" >
+      <Size>6GT2 x 820</Size>
+      <Width>6</Width>
+      <Teeth>410</Teeth>
+    </Member>
+    <Member moniker="6-GT2-420" >
+      <Size>6GT2 x 840</Size>
+      <Width>6</Width>
+      <Teeth>420</Teeth>
+    </Member>
+    <Member moniker="6-GT2-430" >
+      <Size>6GT2 x 860</Size>
+      <Width>6</Width>
+      <Teeth>430</Teeth>
+    </Member>
+    <Member moniker="6-GT2-440" >
+      <Size>6GT2 x 880</Size>
+      <Width>6</Width>
+      <Teeth>440</Teeth>
+    </Member>
+    <Member moniker="6-GT2-450" >
+      <Size>6GT2 x 900</Size>
+      <Width>6</Width>
+      <Teeth>450</Teeth>
+    </Member>
+    <Member moniker="6-GT2-460" >
+      <Size>6GT2 x 920</Size>
+      <Width>6</Width>
+      <Teeth>460</Teeth>
+    </Member>
+    <Member moniker="6-GT2-470" >
+      <Size>6GT2 x 940</Size>
+      <Width>6</Width>
+      <Teeth>470</Teeth>
+    </Member>
+    <Member moniker="6-GT2-480" >
+      <Size>6GT2 x 960</Size>
+      <Width>6</Width>
+      <Teeth>480</Teeth>
+    </Member>
+    <Member moniker="6-GT2-490" >
+      <Size>6GT2 x 980</Size>
+      <Width>6</Width>
+      <Teeth>490</Teeth>
+    </Member>
+    <Member moniker="6-GT2-500" >
+      <Size>6GT2 x 1000</Size>
+      <Width>6</Width>
+      <Teeth>500</Teeth>
+    </Member>
+    <Member moniker="6-GT2-520" >
+      <Size>6GT2 x 1040</Size>
+      <Width>6</Width>
+      <Teeth>520</Teeth>
+    </Member>
+    <Member moniker="6-GT2-550" >
+      <Size>6GT2 x 1100</Size>
+      <Width>6</Width>
+      <Teeth>550</Teeth>
+    </Member>
+    <Member moniker="6-GT2-570" >
+      <Size>6GT2 x 1140</Size>
+      <Width>6</Width>
+      <Teeth>570</Teeth>
+    </Member>
+    <Member moniker="6-GT2-590" >
+      <Size>6GT2 x 1180</Size>
+      <Width>6</Width>
+      <Teeth>590</Teeth>
+    </Member>
+    <Member moniker="6-GT2-610" >
+      <Size>6GT2 x 1220</Size>
+      <Width>6</Width>
+      <Teeth>610</Teeth>
+    </Member>
+    <Member moniker="6-GT2-630" >
+      <Size>6GT2 x 1260</Size>
+      <Width>6</Width>
+      <Teeth>630</Teeth>
+    </Member>
+    <Member moniker="6-GT2-670" >
+      <Size>6GT2 x 1340</Size>
+      <Width>6</Width>
+      <Teeth>670</Teeth>
+    </Member>
+    <Member moniker="6-GT2-710" >
+      <Size>6GT2 x 1420</Size>
+      <Width>6</Width>
+      <Teeth>710</Teeth>
+    </Member>
+    <Member moniker="6-GT2-762" >
+      <Size>6GT2 x 1524</Size>
+      <Width>6</Width>
+      <Teeth>762</Teeth>
+    </Member>
+    <Member moniker="9-GT2-55" >
+      <Size>9GT2 x 110</Size>
+      <Width>9</Width>
+      <Teeth>55</Teeth>
+    </Member>
+    <Member moniker="9-GT2-60" >
+      <Size>9GT2 x 120</Size>
+      <Width>9</Width>
+      <Teeth>60</Teeth>
+    </Member>
+    <Member moniker="9-GT2-70" >
+      <Size>9GT2 x 140</Size>
+      <Width>9</Width>
+      <Teeth>70</Teeth>
+    </Member>
+    <Member moniker="9-GT2-75" >
+      <Size>9GT2 x 150</Size>
+      <Width>9</Width>
+      <Teeth>75</Teeth>
+    </Member>
+    <Member moniker="9-GT2-80" >
+      <Size>9GT2 x 160</Size>
+      <Width>9</Width>
+      <Teeth>80</Teeth>
+    </Member>
+    <Member moniker="9-GT2-85" >
+      <Size>9GT2 x 170</Size>
+      <Width>9</Width>
+      <Teeth>85</Teeth>
+    </Member>
+    <Member moniker="9-GT2-90" >
+      <Size>9GT2 x 180</Size>
+      <Width>9</Width>
+      <Teeth>90</Teeth>
+    </Member>
+    <Member moniker="9-GT2-95" >
+      <Size>9GT2 x 190</Size>
+      <Width>9</Width>
+      <Teeth>95</Teeth>
+    </Member>
+    <Member moniker="9-GT2-100" >
+      <Size>9GT2 x 200</Size>
+      <Width>9</Width>
+      <Teeth>100</Teeth>
+    </Member>
+    <Member moniker="9-GT2-105" >
+      <Size>9GT2 x 210</Size>
+      <Width>9</Width>
+      <Teeth>105</Teeth>
+    </Member>
+    <Member moniker="9-GT2-110" >
+      <Size>9GT2 x 220</Size>
+      <Width>9</Width>
+      <Teeth>110</Teeth>
+    </Member>
+    <Member moniker="9-GT2-115" >
+      <Size>9GT2 x 230</Size>
+      <Width>9</Width>
+      <Teeth>115</Teeth>
+    </Member>
+    <Member moniker="9-GT2-120" >
+      <Size>9GT2 x 240</Size>
+      <Width>9</Width>
+      <Teeth>120</Teeth>
+    </Member>
+    <Member moniker="9-GT2-125" >
+      <Size>9GT2 x 250</Size>
+      <Width>9</Width>
+      <Teeth>125</Teeth>
+    </Member>
+    <Member moniker="9-GT2-130" >
+      <Size>9GT2 x 260</Size>
+      <Width>9</Width>
+      <Teeth>130</Teeth>
+    </Member>
+    <Member moniker="9-GT2-140" >
+      <Size>9GT2 x 280</Size>
+      <Width>9</Width>
+      <Teeth>140</Teeth>
+    </Member>
+    <Member moniker="9-GT2-150" >
+      <Size>9GT2 x 300</Size>
+      <Width>9</Width>
+      <Teeth>150</Teeth>
+    </Member>
+    <Member moniker="9-GT2-160" >
+      <Size>9GT2 x 320</Size>
+      <Width>9</Width>
+      <Teeth>160</Teeth>
+    </Member>
+    <Member moniker="9-GT2-170" >
+      <Size>9GT2 x 340</Size>
+      <Width>9</Width>
+      <Teeth>170</Teeth>
+    </Member>
+    <Member moniker="9-GT2-175" >
+      <Size>9GT2 x 350</Size>
+      <Width>9</Width>
+      <Teeth>175</Teeth>
+    </Member>
+    <Member moniker="9-GT2-180" >
+      <Size>9GT2 x 360</Size>
+      <Width>9</Width>
+      <Teeth>180</Teeth>
+    </Member>
+    <Member moniker="9-GT2-190" >
+      <Size>9GT2 x 380</Size>
+      <Width>9</Width>
+      <Teeth>190</Teeth>
+    </Member>
+    <Member moniker="9-GT2-200" >
+      <Size>9GT2 x 400</Size>
+      <Width>9</Width>
+      <Teeth>200</Teeth>
+    </Member>
+    <Member moniker="9-GT2-210" >
+      <Size>9GT2 x 420</Size>
+      <Width>9</Width>
+      <Teeth>210</Teeth>
+    </Member>
+    <Member moniker="9-GT2-220" >
+      <Size>9GT2 x 440</Size>
+      <Width>9</Width>
+      <Teeth>220</Teeth>
+    </Member>
+    <Member moniker="9-GT2-230" >
+      <Size>9GT2 x 460</Size>
+      <Width>9</Width>
+      <Teeth>230</Teeth>
+    </Member>
+    <Member moniker="9-GT2-240" >
+      <Size>9GT2 x 480</Size>
+      <Width>9</Width>
+      <Teeth>240</Teeth>
+    </Member>
+    <Member moniker="9-GT2-250" >
+      <Size>9GT2 x 500</Size>
+      <Width>9</Width>
+      <Teeth>250</Teeth>
+    </Member>
+    <Member moniker="9-GT2-260" >
+      <Size>9GT2 x 520</Size>
+      <Width>9</Width>
+      <Teeth>260</Teeth>
+    </Member>
+    <Member moniker="9-GT2-270" >
+      <Size>9GT2 x 540</Size>
+      <Width>9</Width>
+      <Teeth>270</Teeth>
+    </Member>
+    <Member moniker="9-GT2-280" >
+      <Size>9GT2 x 560</Size>
+      <Width>9</Width>
+      <Teeth>280</Teeth>
+    </Member>
+    <Member moniker="9-GT2-290" >
+      <Size>9GT2 x 580</Size>
+      <Width>9</Width>
+      <Teeth>290</Teeth>
+    </Member>
+    <Member moniker="9-GT2-300" >
+      <Size>9GT2 x 600</Size>
+      <Width>9</Width>
+      <Teeth>300</Teeth>
+    </Member>
+    <Member moniker="9-GT2-310" >
+      <Size>9GT2 x 620</Size>
+      <Width>9</Width>
+      <Teeth>310</Teeth>
+    </Member>
+    <Member moniker="9-GT2-320" >
+      <Size>9GT2 x 640</Size>
+      <Width>9</Width>
+      <Teeth>320</Teeth>
+    </Member>
+    <Member moniker="9-GT2-330" >
+      <Size>9GT2 x 660</Size>
+      <Width>9</Width>
+      <Teeth>330</Teeth>
+    </Member>
+    <Member moniker="9-GT2-340" >
+      <Size>9GT2 x 680</Size>
+      <Width>9</Width>
+      <Teeth>340</Teeth>
+    </Member>
+    <Member moniker="9-GT2-350" >
+      <Size>9GT2 x 700</Size>
+      <Width>9</Width>
+      <Teeth>350</Teeth>
+    </Member>
+    <Member moniker="9-GT2-360" >
+      <Size>9GT2 x 720</Size>
+      <Width>9</Width>
+      <Teeth>360</Teeth>
+    </Member>
+    <Member moniker="9-GT2-370" >
+      <Size>9GT2 x 740</Size>
+      <Width>9</Width>
+      <Teeth>370</Teeth>
+    </Member>
+    <Member moniker="9-GT2-380" >
+      <Size>9GT2 x 760</Size>
+      <Width>9</Width>
+      <Teeth>380</Teeth>
+    </Member>
+    <Member moniker="9-GT2-390" >
+      <Size>9GT2 x 780</Size>
+      <Width>9</Width>
+      <Teeth>390</Teeth>
+    </Member>
+    <Member moniker="9-GT2-400" >
+      <Size>9GT2 x 800</Size>
+      <Width>9</Width>
+      <Teeth>400</Teeth>
+    </Member>
+    <Member moniker="9-GT2-410" >
+      <Size>9GT2 x 820</Size>
+      <Width>9</Width>
+      <Teeth>410</Teeth>
+    </Member>
+    <Member moniker="9-GT2-420" >
+      <Size>9GT2 x 840</Size>
+      <Width>9</Width>
+      <Teeth>420</Teeth>
+    </Member>
+    <Member moniker="9-GT2-430" >
+      <Size>9GT2 x 860</Size>
+      <Width>9</Width>
+      <Teeth>430</Teeth>
+    </Member>
+    <Member moniker="9-GT2-440" >
+      <Size>9GT2 x 880</Size>
+      <Width>9</Width>
+      <Teeth>440</Teeth>
+    </Member>
+    <Member moniker="9-GT2-450" >
+      <Size>9GT2 x 900</Size>
+      <Width>9</Width>
+      <Teeth>450</Teeth>
+    </Member>
+    <Member moniker="9-GT2-460" >
+      <Size>9GT2 x 920</Size>
+      <Width>9</Width>
+      <Teeth>460</Teeth>
+    </Member>
+    <Member moniker="9-GT2-470" >
+      <Size>9GT2 x 940</Size>
+      <Width>9</Width>
+      <Teeth>470</Teeth>
+    </Member>
+    <Member moniker="9-GT2-480" >
+      <Size>9GT2 x 960</Size>
+      <Width>9</Width>
+      <Teeth>480</Teeth>
+    </Member>
+    <Member moniker="9-GT2-490" >
+      <Size>9GT2 x 980</Size>
+      <Width>9</Width>
+      <Teeth>490</Teeth>
+    </Member>
+    <Member moniker="9-GT2-500" >
+      <Size>9GT2 x 1000</Size>
+      <Width>9</Width>
+      <Teeth>500</Teeth>
+    </Member>
+    <Member moniker="9-GT2-520" >
+      <Size>9GT2 x 1040</Size>
+      <Width>9</Width>
+      <Teeth>520</Teeth>
+    </Member>
+    <Member moniker="9-GT2-550" >
+      <Size>9GT2 x 1100</Size>
+      <Width>9</Width>
+      <Teeth>550</Teeth>
+    </Member>
+    <Member moniker="9-GT2-570" >
+      <Size>9GT2 x 1140</Size>
+      <Width>9</Width>
+      <Teeth>570</Teeth>
+    </Member>
+    <Member moniker="9-GT2-590" >
+      <Size>9GT2 x 1180</Size>
+      <Width>9</Width>
+      <Teeth>590</Teeth>
+    </Member>
+    <Member moniker="9-GT2-610" >
+      <Size>9GT2 x 1220</Size>
+      <Width>9</Width>
+      <Teeth>610</Teeth>
+    </Member>
+    <Member moniker="9-GT2-630" >
+      <Size>9GT2 x 1260</Size>
+      <Width>9</Width>
+      <Teeth>630</Teeth>
+    </Member>
+    <Member moniker="9-GT2-670" >
+      <Size>9GT2 x 1340</Size>
+      <Width>9</Width>
+      <Teeth>670</Teeth>
+    </Member>
+    <Member moniker="9-GT2-710" >
+      <Size>9GT2 x 1420</Size>
+      <Width>9</Width>
+      <Teeth>710</Teeth>
+    </Member>
+    <Member moniker="9-GT2-762" >
+      <Size>9GT2 x 1524</Size>
+      <Width>9</Width>
+      <Teeth>762</Teeth>
+    </Member>
+  </Members>
+</CustomFamily>

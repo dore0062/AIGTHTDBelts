@@ -1,0 +1,1045 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFamily revision="1.0" category="SBELTS" thumbnail="HTD5M-ISO13050.jpg" measuresystem="metric" name="HTD 5M" desc="HTD 5M:Single-sided synchronous belt (ISO 13050)" profile="single">
+  <Parameters>
+    <DisplayName src="fixed" dt="string" units="ul">HTD 5M:Single-sided synchronous belt (ISO 13050)</DisplayName>
+    <Size src="table" dt="string" units="ul"/>
+    <Pitch src="fixed" dt="number" units="mm">5</Pitch>
+    <S src="fixed" dt="number" units="mm">1.65</S>
+    <ht src="fixed" dt="number" units="mm">2.06</ht>
+    <PitchOfst src="fixed" dt="number" units="mm">0.571</PitchOfst>
+    <beta src="fixed" dt="number" units="deg">40</beta>
+    <Height src="fixed" dt="number" units="mm" >3.81</Height>
+    <ra src="fixed" dt="number" units="mm" >0.4</ra>
+    <rr src="fixed" dt="number" units="mm" >0.4</rr>
+    <Width0 src="fixed" dt="number" units="mm">15</Width0>
+    <Width src="table" dt="number" units="mm" />
+    <Teeth src="table" dt="number" units="ul" />
+    <MaxFlexFq src="fixed" dt="number" units="Hz">60</MaxFlexFq>
+    <MaxSpeed src="fixed" dt="number" units="m/s">60</MaxSpeed>
+    <Weight src="fixed" dt="number" units="kg/m">0.038</Weight>
+    <Dpkmin src="fixed" dt="number" units="mm">19.1</Dpkmin>
+    <MaxTension src="fixed" dt="number" units="N">630</MaxTension>
+  </Parameters>
+  <Members>
+    <Member moniker="9-HTD5M-36" >
+      <Size>9HTD5M x 180</Size>
+      <Width>9</Width>
+      <Teeth>36</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-40" >
+      <Size>9HTD5M x 200</Size>
+      <Width>9</Width>
+      <Teeth>40</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-45" >
+      <Size>9HTD5M x 225</Size>
+      <Width>9</Width>
+      <Teeth>45</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-50" >
+      <Size>9HTD5M x 250</Size>
+      <Width>9</Width>
+      <Teeth>50</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-55" >
+      <Size>9HTD5M x 275</Size>
+      <Width>9</Width>
+      <Teeth>55</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-58" >
+      <Size>9HTD5M x 290</Size>
+      <Width>9</Width>
+      <Teeth>58</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-60" >
+      <Size>9HTD5M x 300</Size>
+      <Width>9</Width>
+      <Teeth>60</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-62" >
+      <Size>9HTD5M x 310</Size>
+      <Width>9</Width>
+      <Teeth>62</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-64" >
+      <Size>9HTD5M x 320</Size>
+      <Width>9</Width>
+      <Teeth>64</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-66" >
+      <Size>9HTD5M x 330</Size>
+      <Width>9</Width>
+      <Teeth>66</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-68" >
+      <Size>9HTD5M x 340</Size>
+      <Width>9</Width>
+      <Teeth>68</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-70" >
+      <Size>9HTD5M x 350</Size>
+      <Width>9</Width>
+      <Teeth>70</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-72" >
+      <Size>9HTD5M x 360</Size>
+      <Width>9</Width>
+      <Teeth>72</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-74" >
+      <Size>9HTD5M x 370</Size>
+      <Width>9</Width>
+      <Teeth>74</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-76" >
+      <Size>9HTD5M x 380</Size>
+      <Width>9</Width>
+      <Teeth>76</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-78" >
+      <Size>9HTD5M x 390</Size>
+      <Width>9</Width>
+      <Teeth>78</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-80" >
+      <Size>9HTD5M x 400</Size>
+      <Width>9</Width>
+      <Teeth>80</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-82" >
+      <Size>9HTD5M x 410</Size>
+      <Width>9</Width>
+      <Teeth>82</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-84" >
+      <Size>9HTD5M x 420</Size>
+      <Width>9</Width>
+      <Teeth>84</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-86" >
+      <Size>9HTD5M x 430</Size>
+      <Width>9</Width>
+      <Teeth>86</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-88" >
+      <Size>9HTD5M x 440</Size>
+      <Width>9</Width>
+      <Teeth>88</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-90" >
+      <Size>9HTD5M x 450</Size>
+      <Width>9</Width>
+      <Teeth>90</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-92" >
+      <Size>9HTD5M x 460</Size>
+      <Width>9</Width>
+      <Teeth>92</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-94" >
+      <Size>9HTD5M x 470</Size>
+      <Width>9</Width>
+      <Teeth>94</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-96" >
+      <Size>9HTD5M x 480</Size>
+      <Width>9</Width>
+      <Teeth>96</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-98" >
+      <Size>9HTD5M x 490</Size>
+      <Width>9</Width>
+      <Teeth>98</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-100" >
+      <Size>9HTD5M x 500</Size>
+      <Width>9</Width>
+      <Teeth>100</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-105" >
+      <Size>9HTD5M x 525</Size>
+      <Width>9</Width>
+      <Teeth>105</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-110" >
+      <Size>9HTD5M x 550</Size>
+      <Width>9</Width>
+      <Teeth>110</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-115" >
+      <Size>9HTD5M x 575</Size>
+      <Width>9</Width>
+      <Teeth>115</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-120" >
+      <Size>9HTD5M x 600</Size>
+      <Width>9</Width>
+      <Teeth>120</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-125" >
+      <Size>9HTD5M x 625</Size>
+      <Width>9</Width>
+      <Teeth>125</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-130" >
+      <Size>9HTD5M x 650</Size>
+      <Width>9</Width>
+      <Teeth>130</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-135" >
+      <Size>9HTD5M x 675</Size>
+      <Width>9</Width>
+      <Teeth>135</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-140" >
+      <Size>9HTD5M x 700</Size>
+      <Width>9</Width>
+      <Teeth>140</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-150" >
+      <Size>9HTD5M x 750</Size>
+      <Width>9</Width>
+      <Teeth>150</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-155" >
+      <Size>9HTD5M x 775</Size>
+      <Width>9</Width>
+      <Teeth>155</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-160" >
+      <Size>9HTD5M x 800</Size>
+      <Width>9</Width>
+      <Teeth>160</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-170" >
+      <Size>9HTD5M x 850</Size>
+      <Width>9</Width>
+      <Teeth>170</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-175" >
+      <Size>9HTD5M x 875</Size>
+      <Width>9</Width>
+      <Teeth>175</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-180" >
+      <Size>9HTD5M x 900</Size>
+      <Width>9</Width>
+      <Teeth>180</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-190" >
+      <Size>9HTD5M x 950</Size>
+      <Width>9</Width>
+      <Teeth>190</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-200" >
+      <Size>9HTD5M x 1000</Size>
+      <Width>9</Width>
+      <Teeth>200</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-210" >
+      <Size>9HTD5M x 1050</Size>
+      <Width>9</Width>
+      <Teeth>210</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-220" >
+      <Size>9HTD5M x 1100</Size>
+      <Width>9</Width>
+      <Teeth>220</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-225" >
+      <Size>9HTD5M x 1125</Size>
+      <Width>9</Width>
+      <Teeth>225</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-230" >
+      <Size>9HTD5M x 1150</Size>
+      <Width>9</Width>
+      <Teeth>230</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-240" >
+      <Size>9HTD5M x 1200</Size>
+      <Width>9</Width>
+      <Teeth>240</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-250" >
+      <Size>9HTD5M x 1250</Size>
+      <Width>9</Width>
+      <Teeth>250</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-260" >
+      <Size>9HTD5M x 1300</Size>
+      <Width>9</Width>
+      <Teeth>260</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-270" >
+      <Size>9HTD5M x 1350</Size>
+      <Width>9</Width>
+      <Teeth>270</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-280" >
+      <Size>9HTD5M x 1400</Size>
+      <Width>9</Width>
+      <Teeth>280</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-290" >
+      <Size>9HTD5M x 1450</Size>
+      <Width>9</Width>
+      <Teeth>290</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-300" >
+      <Size>9HTD5M x 1500</Size>
+      <Width>9</Width>
+      <Teeth>300</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-310" >
+      <Size>9HTD5M x 1550</Size>
+      <Width>9</Width>
+      <Teeth>310</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-320" >
+      <Size>9HTD5M x 1600</Size>
+      <Width>9</Width>
+      <Teeth>320</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-340" >
+      <Size>9HTD5M x 1700</Size>
+      <Width>9</Width>
+      <Teeth>340</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-350" >
+      <Size>9HTD5M x 1750</Size>
+      <Width>9</Width>
+      <Teeth>350</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-360" >
+      <Size>9HTD5M x 1800</Size>
+      <Width>9</Width>
+      <Teeth>360</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-380" >
+      <Size>9HTD5M x 1900</Size>
+      <Width>9</Width>
+      <Teeth>380</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-400" >
+      <Size>9HTD5M x 2000</Size>
+      <Width>9</Width>
+      <Teeth>400</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-420" >
+      <Size>9HTD5M x 2100</Size>
+      <Width>9</Width>
+      <Teeth>420</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-450" >
+      <Size>9HTD5M x 2250</Size>
+      <Width>9</Width>
+      <Teeth>450</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-480" >
+      <Size>9HTD5M x 2400</Size>
+      <Width>9</Width>
+      <Teeth>480</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-500" >
+      <Size>9HTD5M x 2500</Size>
+      <Width>9</Width>
+      <Teeth>500</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-560" >
+      <Size>9HTD5M x 2800</Size>
+      <Width>9</Width>
+      <Teeth>560</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-600" >
+      <Size>9HTD5M x 3000</Size>
+      <Width>9</Width>
+      <Teeth>600</Teeth>
+    </Member>
+    <Member moniker="9-HTD5M-700" >
+      <Size>9HTD5M x 3500</Size>
+      <Width>9</Width>
+      <Teeth>700</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-36" >
+      <Size>15HTD5M x 180</Size>
+      <Width>15</Width>
+      <Teeth>36</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-40" >
+      <Size>15HTD5M x 200</Size>
+      <Width>15</Width>
+      <Teeth>40</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-45" >
+      <Size>15HTD5M x 225</Size>
+      <Width>15</Width>
+      <Teeth>45</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-50" >
+      <Size>15HTD5M x 250</Size>
+      <Width>15</Width>
+      <Teeth>50</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-55" >
+      <Size>15HTD5M x 275</Size>
+      <Width>15</Width>
+      <Teeth>55</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-58" >
+      <Size>15HTD5M x 290</Size>
+      <Width>15</Width>
+      <Teeth>58</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-60" >
+      <Size>15HTD5M x 300</Size>
+      <Width>15</Width>
+      <Teeth>60</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-62" >
+      <Size>15HTD5M x 310</Size>
+      <Width>15</Width>
+      <Teeth>62</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-64" >
+      <Size>15HTD5M x 320</Size>
+      <Width>15</Width>
+      <Teeth>64</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-66" >
+      <Size>15HTD5M x 330</Size>
+      <Width>15</Width>
+      <Teeth>66</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-68" >
+      <Size>15HTD5M x 340</Size>
+      <Width>15</Width>
+      <Teeth>68</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-70" >
+      <Size>15HTD5M x 350</Size>
+      <Width>15</Width>
+      <Teeth>70</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-72" >
+      <Size>15HTD5M x 360</Size>
+      <Width>15</Width>
+      <Teeth>72</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-74" >
+      <Size>15HTD5M x 370</Size>
+      <Width>15</Width>
+      <Teeth>74</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-76" >
+      <Size>15HTD5M x 380</Size>
+      <Width>15</Width>
+      <Teeth>76</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-78" >
+      <Size>15HTD5M x 390</Size>
+      <Width>15</Width>
+      <Teeth>78</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-80" >
+      <Size>15HTD5M x 400</Size>
+      <Width>15</Width>
+      <Teeth>80</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-82" >
+      <Size>15HTD5M x 410</Size>
+      <Width>15</Width>
+      <Teeth>82</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-84" >
+      <Size>15HTD5M x 420</Size>
+      <Width>15</Width>
+      <Teeth>84</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-86" >
+      <Size>15HTD5M x 430</Size>
+      <Width>15</Width>
+      <Teeth>86</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-88" >
+      <Size>15HTD5M x 440</Size>
+      <Width>15</Width>
+      <Teeth>88</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-90" >
+      <Size>15HTD5M x 450</Size>
+      <Width>15</Width>
+      <Teeth>90</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-92" >
+      <Size>15HTD5M x 460</Size>
+      <Width>15</Width>
+      <Teeth>92</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-94" >
+      <Size>15HTD5M x 470</Size>
+      <Width>15</Width>
+      <Teeth>94</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-96" >
+      <Size>15HTD5M x 480</Size>
+      <Width>15</Width>
+      <Teeth>96</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-98" >
+      <Size>15HTD5M x 490</Size>
+      <Width>15</Width>
+      <Teeth>98</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-100" >
+      <Size>15HTD5M x 500</Size>
+      <Width>15</Width>
+      <Teeth>100</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-105" >
+      <Size>15HTD5M x 525</Size>
+      <Width>15</Width>
+      <Teeth>105</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-110" >
+      <Size>15HTD5M x 550</Size>
+      <Width>15</Width>
+      <Teeth>110</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-115" >
+      <Size>15HTD5M x 575</Size>
+      <Width>15</Width>
+      <Teeth>115</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-120" >
+      <Size>15HTD5M x 600</Size>
+      <Width>15</Width>
+      <Teeth>120</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-125" >
+      <Size>15HTD5M x 625</Size>
+      <Width>15</Width>
+      <Teeth>125</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-130" >
+      <Size>15HTD5M x 650</Size>
+      <Width>15</Width>
+      <Teeth>130</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-135" >
+      <Size>15HTD5M x 675</Size>
+      <Width>15</Width>
+      <Teeth>135</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-140" >
+      <Size>15HTD5M x 700</Size>
+      <Width>15</Width>
+      <Teeth>140</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-150" >
+      <Size>15HTD5M x 750</Size>
+      <Width>15</Width>
+      <Teeth>150</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-155" >
+      <Size>15HTD5M x 775</Size>
+      <Width>15</Width>
+      <Teeth>155</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-160" >
+      <Size>15HTD5M x 800</Size>
+      <Width>15</Width>
+      <Teeth>160</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-170" >
+      <Size>15HTD5M x 850</Size>
+      <Width>15</Width>
+      <Teeth>170</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-175" >
+      <Size>15HTD5M x 875</Size>
+      <Width>15</Width>
+      <Teeth>175</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-180" >
+      <Size>15HTD5M x 900</Size>
+      <Width>15</Width>
+      <Teeth>180</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-190" >
+      <Size>15HTD5M x 950</Size>
+      <Width>15</Width>
+      <Teeth>190</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-200" >
+      <Size>15HTD5M x 1000</Size>
+      <Width>15</Width>
+      <Teeth>200</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-210" >
+      <Size>15HTD5M x 1050</Size>
+      <Width>15</Width>
+      <Teeth>210</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-220" >
+      <Size>15HTD5M x 1100</Size>
+      <Width>15</Width>
+      <Teeth>220</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-225" >
+      <Size>15HTD5M x 1125</Size>
+      <Width>15</Width>
+      <Teeth>225</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-230" >
+      <Size>15HTD5M x 1150</Size>
+      <Width>15</Width>
+      <Teeth>230</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-240" >
+      <Size>15HTD5M x 1200</Size>
+      <Width>15</Width>
+      <Teeth>240</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-250" >
+      <Size>15HTD5M x 1250</Size>
+      <Width>15</Width>
+      <Teeth>250</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-260" >
+      <Size>15HTD5M x 1300</Size>
+      <Width>15</Width>
+      <Teeth>260</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-270" >
+      <Size>15HTD5M x 1350</Size>
+      <Width>15</Width>
+      <Teeth>270</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-280" >
+      <Size>15HTD5M x 1400</Size>
+      <Width>15</Width>
+      <Teeth>280</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-290" >
+      <Size>15HTD5M x 1450</Size>
+      <Width>15</Width>
+      <Teeth>290</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-300" >
+      <Size>15HTD5M x 1500</Size>
+      <Width>15</Width>
+      <Teeth>300</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-310" >
+      <Size>15HTD5M x 1550</Size>
+      <Width>15</Width>
+      <Teeth>310</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-320" >
+      <Size>15HTD5M x 1600</Size>
+      <Width>15</Width>
+      <Teeth>320</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-340" >
+      <Size>15HTD5M x 1700</Size>
+      <Width>15</Width>
+      <Teeth>340</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-350" >
+      <Size>15HTD5M x 1750</Size>
+      <Width>15</Width>
+      <Teeth>350</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-360" >
+      <Size>15HTD5M x 1800</Size>
+      <Width>15</Width>
+      <Teeth>360</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-380" >
+      <Size>15HTD5M x 1900</Size>
+      <Width>15</Width>
+      <Teeth>380</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-400" >
+      <Size>15HTD5M x 2000</Size>
+      <Width>15</Width>
+      <Teeth>400</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-420" >
+      <Size>15HTD5M x 2100</Size>
+      <Width>15</Width>
+      <Teeth>420</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-450" >
+      <Size>15HTD5M x 2250</Size>
+      <Width>15</Width>
+      <Teeth>450</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-480" >
+      <Size>15HTD5M x 2400</Size>
+      <Width>15</Width>
+      <Teeth>480</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-500" >
+      <Size>15HTD5M x 2500</Size>
+      <Width>15</Width>
+      <Teeth>500</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-560" >
+      <Size>15HTD5M x 2800</Size>
+      <Width>15</Width>
+      <Teeth>560</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-600" >
+      <Size>15HTD5M x 3000</Size>
+      <Width>15</Width>
+      <Teeth>600</Teeth>
+    </Member>
+    <Member moniker="15-HTD5M-700" >
+      <Size>15HTD5M x 3500</Size>
+      <Width>15</Width>
+      <Teeth>700</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-36" >
+      <Size>25HTD5M x 180</Size>
+      <Width>25</Width>
+      <Teeth>36</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-40" >
+      <Size>25HTD5M x 200</Size>
+      <Width>25</Width>
+      <Teeth>40</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-45" >
+      <Size>25HTD5M x 225</Size>
+      <Width>25</Width>
+      <Teeth>45</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-50" >
+      <Size>25HTD5M x 250</Size>
+      <Width>25</Width>
+      <Teeth>50</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-55" >
+      <Size>25HTD5M x 275</Size>
+      <Width>25</Width>
+      <Teeth>55</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-58" >
+      <Size>25HTD5M x 290</Size>
+      <Width>25</Width>
+      <Teeth>58</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-60" >
+      <Size>25HTD5M x 300</Size>
+      <Width>25</Width>
+      <Teeth>60</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-62" >
+      <Size>25HTD5M x 310</Size>
+      <Width>25</Width>
+      <Teeth>62</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-64" >
+      <Size>25HTD5M x 320</Size>
+      <Width>25</Width>
+      <Teeth>64</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-66" >
+      <Size>25HTD5M x 330</Size>
+      <Width>25</Width>
+      <Teeth>66</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-68" >
+      <Size>25HTD5M x 340</Size>
+      <Width>25</Width>
+      <Teeth>68</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-70" >
+      <Size>25HTD5M x 350</Size>
+      <Width>25</Width>
+      <Teeth>70</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-72" >
+      <Size>25HTD5M x 360</Size>
+      <Width>25</Width>
+      <Teeth>72</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-74" >
+      <Size>25HTD5M x 370</Size>
+      <Width>25</Width>
+      <Teeth>74</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-76" >
+      <Size>25HTD5M x 380</Size>
+      <Width>25</Width>
+      <Teeth>76</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-78" >
+      <Size>25HTD5M x 390</Size>
+      <Width>25</Width>
+      <Teeth>78</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-80" >
+      <Size>25HTD5M x 400</Size>
+      <Width>25</Width>
+      <Teeth>80</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-82" >
+      <Size>25HTD5M x 410</Size>
+      <Width>25</Width>
+      <Teeth>82</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-84" >
+      <Size>25HTD5M x 420</Size>
+      <Width>25</Width>
+      <Teeth>84</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-86" >
+      <Size>25HTD5M x 430</Size>
+      <Width>25</Width>
+      <Teeth>86</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-88" >
+      <Size>25HTD5M x 440</Size>
+      <Width>25</Width>
+      <Teeth>88</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-90" >
+      <Size>25HTD5M x 450</Size>
+      <Width>25</Width>
+      <Teeth>90</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-92" >
+      <Size>25HTD5M x 460</Size>
+      <Width>25</Width>
+      <Teeth>92</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-94" >
+      <Size>25HTD5M x 470</Size>
+      <Width>25</Width>
+      <Teeth>94</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-96" >
+      <Size>25HTD5M x 480</Size>
+      <Width>25</Width>
+      <Teeth>96</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-98" >
+      <Size>25HTD5M x 490</Size>
+      <Width>25</Width>
+      <Teeth>98</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-100" >
+      <Size>25HTD5M x 500</Size>
+      <Width>25</Width>
+      <Teeth>100</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-105" >
+      <Size>25HTD5M x 525</Size>
+      <Width>25</Width>
+      <Teeth>105</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-110" >
+      <Size>25HTD5M x 550</Size>
+      <Width>25</Width>
+      <Teeth>110</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-115" >
+      <Size>25HTD5M x 575</Size>
+      <Width>25</Width>
+      <Teeth>115</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-120" >
+      <Size>25HTD5M x 600</Size>
+      <Width>25</Width>
+      <Teeth>120</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-125" >
+      <Size>25HTD5M x 625</Size>
+      <Width>25</Width>
+      <Teeth>125</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-130" >
+      <Size>25HTD5M x 650</Size>
+      <Width>25</Width>
+      <Teeth>130</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-135" >
+      <Size>25HTD5M x 675</Size>
+      <Width>25</Width>
+      <Teeth>135</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-140" >
+      <Size>25HTD5M x 700</Size>
+      <Width>25</Width>
+      <Teeth>140</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-150" >
+      <Size>25HTD5M x 750</Size>
+      <Width>25</Width>
+      <Teeth>150</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-155" >
+      <Size>25HTD5M x 775</Size>
+      <Width>25</Width>
+      <Teeth>155</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-160" >
+      <Size>25HTD5M x 800</Size>
+      <Width>25</Width>
+      <Teeth>160</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-170" >
+      <Size>25HTD5M x 850</Size>
+      <Width>25</Width>
+      <Teeth>170</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-175" >
+      <Size>25HTD5M x 875</Size>
+      <Width>25</Width>
+      <Teeth>175</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-180" >
+      <Size>25HTD5M x 900</Size>
+      <Width>25</Width>
+      <Teeth>180</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-190" >
+      <Size>25HTD5M x 950</Size>
+      <Width>25</Width>
+      <Teeth>190</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-200" >
+      <Size>25HTD5M x 1000</Size>
+      <Width>25</Width>
+      <Teeth>200</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-210" >
+      <Size>25HTD5M x 1050</Size>
+      <Width>25</Width>
+      <Teeth>210</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-220" >
+      <Size>25HTD5M x 1100</Size>
+      <Width>25</Width>
+      <Teeth>220</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-225" >
+      <Size>25HTD5M x 1125</Size>
+      <Width>25</Width>
+      <Teeth>225</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-230" >
+      <Size>25HTD5M x 1150</Size>
+      <Width>25</Width>
+      <Teeth>230</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-240" >
+      <Size>25HTD5M x 1200</Size>
+      <Width>25</Width>
+      <Teeth>240</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-250" >
+      <Size>25HTD5M x 1250</Size>
+      <Width>25</Width>
+      <Teeth>250</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-260" >
+      <Size>25HTD5M x 1300</Size>
+      <Width>25</Width>
+      <Teeth>260</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-270" >
+      <Size>25HTD5M x 1350</Size>
+      <Width>25</Width>
+      <Teeth>270</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-280" >
+      <Size>25HTD5M x 1400</Size>
+      <Width>25</Width>
+      <Teeth>280</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-290" >
+      <Size>25HTD5M x 1450</Size>
+      <Width>25</Width>
+      <Teeth>290</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-300" >
+      <Size>25HTD5M x 1500</Size>
+      <Width>25</Width>
+      <Teeth>300</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-310" >
+      <Size>25HTD5M x 1550</Size>
+      <Width>25</Width>
+      <Teeth>310</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-320" >
+      <Size>25HTD5M x 1600</Size>
+      <Width>25</Width>
+      <Teeth>320</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-340" >
+      <Size>25HTD5M x 1700</Size>
+      <Width>25</Width>
+      <Teeth>340</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-350" >
+      <Size>25HTD5M x 1750</Size>
+      <Width>25</Width>
+      <Teeth>350</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-360" >
+      <Size>25HTD5M x 1800</Size>
+      <Width>25</Width>
+      <Teeth>360</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-380" >
+      <Size>25HTD5M x 1900</Size>
+      <Width>25</Width>
+      <Teeth>380</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-400" >
+      <Size>25HTD5M x 2000</Size>
+      <Width>25</Width>
+      <Teeth>400</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-420" >
+      <Size>25HTD5M x 2100</Size>
+      <Width>25</Width>
+      <Teeth>420</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-450" >
+      <Size>25HTD5M x 2250</Size>
+      <Width>25</Width>
+      <Teeth>450</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-480" >
+      <Size>25HTD5M x 2400</Size>
+      <Width>25</Width>
+      <Teeth>480</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-500" >
+      <Size>25HTD5M x 2500</Size>
+      <Width>25</Width>
+      <Teeth>500</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-560" >
+      <Size>25HTD5M x 2800</Size>
+      <Width>25</Width>
+      <Teeth>560</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-600" >
+      <Size>25HTD5M x 3000</Size>
+      <Width>25</Width>
+      <Teeth>600</Teeth>
+    </Member>
+    <Member moniker="25-HTD5M-700" >
+      <Size>25HTD5M x 3500</Size>
+      <Width>25</Width>
+      <Teeth>700</Teeth>
+    </Member>
+  </Members>
+</CustomFamily>

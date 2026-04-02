@@ -1,0 +1,1270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFamily revision="1.0" category="SBELTS" thumbnail="GT3-ISO13050.jpg" measuresystem="metric" name="GT3" desc="GT3:Single-sided synchronous belt (ISO 13050)" profile="single">
+  <Parameters>
+    <DisplayName src="fixed" dt="string" units="ul">GT3:Single-sided synchronous belt (ISO 13050)</DisplayName>
+    <Size src="table" dt="string" units="ul"/>
+    <Pitch src="fixed" dt="number" units="mm">3</Pitch>
+    <S src="fixed" dt="number" units="mm">0.845</S>
+    <ht src="fixed" dt="number" units="mm">1.14</ht>
+    <PitchOfst src="fixed" dt="number" units="mm">0.381</PitchOfst>
+    <beta src="fixed" dt="number" units="deg">20</beta>
+    <Height src="fixed" dt="number" units="mm" >2.3</Height>
+    <ra src="fixed" dt="number" units="mm" >0.25</ra>
+    <rr src="fixed" dt="number" units="mm" >0.25</rr>
+    <Width0 src="fixed" dt="number" units="mm">9</Width0>
+    <Width src="table" dt="number" units="mm" />
+    <Teeth src="table" dt="number" units="ul" />
+    <MaxFlexFq src="fixed" dt="number" units="Hz">80</MaxFlexFq>
+    <MaxSpeed src="fixed" dt="number" units="m/s">80</MaxSpeed>
+    <Weight src="fixed" dt="number" units="kg/m">0.012</Weight>
+    <Dpkmin src="fixed" dt="number" units="mm">11.46</Dpkmin>
+    <MaxTension src="fixed" dt="number" units="N">180</MaxTension>
+  </Parameters>
+  <Members>
+    <Member moniker="6-GT3-37" >
+      <Size>6GT3 x 111</Size>
+      <Width>6</Width>
+      <Teeth>37</Teeth>
+    </Member>
+    <Member moniker="6-GT3-40" >
+      <Size>6GT3 x 120</Size>
+      <Width>6</Width>
+      <Teeth>40</Teeth>
+    </Member>
+    <Member moniker="6-GT3-47" >
+      <Size>6GT3 x 141</Size>
+      <Width>6</Width>
+      <Teeth>47</Teeth>
+    </Member>
+    <Member moniker="6-GT3-50" >
+      <Size>6GT3 x 150</Size>
+      <Width>6</Width>
+      <Teeth>50</Teeth>
+    </Member>
+    <Member moniker="6-GT3-58" >
+      <Size>6GT3 x 174</Size>
+      <Width>6</Width>
+      <Teeth>58</Teeth>
+    </Member>
+    <Member moniker="6-GT3-60" >
+      <Size>6GT3 x 180</Size>
+      <Width>6</Width>
+      <Teeth>60</Teeth>
+    </Member>
+    <Member moniker="6-GT3-67" >
+      <Size>6GT3 x 201</Size>
+      <Width>6</Width>
+      <Teeth>67</Teeth>
+    </Member>
+    <Member moniker="6-GT3-69" >
+      <Size>6GT3 x 207</Size>
+      <Width>6</Width>
+      <Teeth>69</Teeth>
+    </Member>
+    <Member moniker="6-GT3-71" >
+      <Size>6GT3 x 213</Size>
+      <Width>6</Width>
+      <Teeth>71</Teeth>
+    </Member>
+    <Member moniker="6-GT3-75" >
+      <Size>6GT3 x 225</Size>
+      <Width>6</Width>
+      <Teeth>75</Teeth>
+    </Member>
+    <Member moniker="6-GT3-81" >
+      <Size>6GT3 x 243</Size>
+      <Width>6</Width>
+      <Teeth>81</Teeth>
+    </Member>
+    <Member moniker="6-GT3-82" >
+      <Size>6GT3 x 246</Size>
+      <Width>6</Width>
+      <Teeth>82</Teeth>
+    </Member>
+    <Member moniker="6-GT3-84" >
+      <Size>6GT3 x 252</Size>
+      <Width>6</Width>
+      <Teeth>84</Teeth>
+    </Member>
+    <Member moniker="6-GT3-88" >
+      <Size>6GT3 x 264</Size>
+      <Width>6</Width>
+      <Teeth>88</Teeth>
+    </Member>
+    <Member moniker="6-GT3-89" >
+      <Size>6GT3 x 267</Size>
+      <Width>6</Width>
+      <Teeth>89</Teeth>
+    </Member>
+    <Member moniker="6-GT3-92" >
+      <Size>6GT3 x 276</Size>
+      <Width>6</Width>
+      <Teeth>92</Teeth>
+    </Member>
+    <Member moniker="6-GT3-95" >
+      <Size>6GT3 x 285</Size>
+      <Width>6</Width>
+      <Teeth>95</Teeth>
+    </Member>
+    <Member moniker="6-GT3-97" >
+      <Size>6GT3 x 291</Size>
+      <Width>6</Width>
+      <Teeth>97</Teeth>
+    </Member>
+    <Member moniker="6-GT3-98" >
+      <Size>6GT3 x 294</Size>
+      <Width>6</Width>
+      <Teeth>98</Teeth>
+    </Member>
+    <Member moniker="6-GT3-100" >
+      <Size>6GT3 x 300</Size>
+      <Width>6</Width>
+      <Teeth>100</Teeth>
+    </Member>
+    <Member moniker="6-GT3-106" >
+      <Size>6GT3 x 318</Size>
+      <Width>6</Width>
+      <Teeth>106</Teeth>
+    </Member>
+    <Member moniker="6-GT3-107" >
+      <Size>6GT3 x 321</Size>
+      <Width>6</Width>
+      <Teeth>107</Teeth>
+    </Member>
+    <Member moniker="6-GT3-110" >
+      <Size>6GT3 x 330</Size>
+      <Width>6</Width>
+      <Teeth>110</Teeth>
+    </Member>
+    <Member moniker="6-GT3-113" >
+      <Size>6GT3 x 339</Size>
+      <Width>6</Width>
+      <Teeth>113</Teeth>
+    </Member>
+    <Member moniker="6-GT3-115" >
+      <Size>6GT3 x 345</Size>
+      <Width>6</Width>
+      <Teeth>115</Teeth>
+    </Member>
+    <Member moniker="6-GT3-116" >
+      <Size>6GT3 x 348</Size>
+      <Width>6</Width>
+      <Teeth>116</Teeth>
+    </Member>
+    <Member moniker="6-GT3-117" >
+      <Size>6GT3 x 351</Size>
+      <Width>6</Width>
+      <Teeth>117</Teeth>
+    </Member>
+    <Member moniker="6-GT3-120" >
+      <Size>6GT3 x 360</Size>
+      <Width>6</Width>
+      <Teeth>120</Teeth>
+    </Member>
+    <Member moniker="6-GT3-123" >
+      <Size>6GT3 x 369</Size>
+      <Width>6</Width>
+      <Teeth>123</Teeth>
+    </Member>
+    <Member moniker="6-GT3-125" >
+      <Size>6GT3 x 375</Size>
+      <Width>6</Width>
+      <Teeth>125</Teeth>
+    </Member>
+    <Member moniker="6-GT3-126" >
+      <Size>6GT3 x 378</Size>
+      <Width>6</Width>
+      <Teeth>126</Teeth>
+    </Member>
+    <Member moniker="6-GT3-128" >
+      <Size>6GT3 x 384</Size>
+      <Width>6</Width>
+      <Teeth>128</Teeth>
+    </Member>
+    <Member moniker="6-GT3-130" >
+      <Size>6GT3 x 390</Size>
+      <Width>6</Width>
+      <Teeth>130</Teeth>
+    </Member>
+    <Member moniker="6-GT3-132" >
+      <Size>6GT3 x 396</Size>
+      <Width>6</Width>
+      <Teeth>132</Teeth>
+    </Member>
+    <Member moniker="6-GT3-134" >
+      <Size>6GT3 x 402</Size>
+      <Width>6</Width>
+      <Teeth>134</Teeth>
+    </Member>
+    <Member moniker="6-GT3-137" >
+      <Size>6GT3 x 411</Size>
+      <Width>6</Width>
+      <Teeth>137</Teeth>
+    </Member>
+    <Member moniker="6-GT3-139" >
+      <Size>6GT3 x 417</Size>
+      <Width>6</Width>
+      <Teeth>139</Teeth>
+    </Member>
+    <Member moniker="6-GT3-140" >
+      <Size>6GT3 x 420</Size>
+      <Width>6</Width>
+      <Teeth>140</Teeth>
+    </Member>
+    <Member moniker="6-GT3-144" >
+      <Size>6GT3 x 432</Size>
+      <Width>6</Width>
+      <Teeth>144</Teeth>
+    </Member>
+    <Member moniker="6-GT3-148" >
+      <Size>6GT3 x 444</Size>
+      <Width>6</Width>
+      <Teeth>148</Teeth>
+    </Member>
+    <Member moniker="6-GT3-150" >
+      <Size>6GT3 x 450</Size>
+      <Width>6</Width>
+      <Teeth>150</Teeth>
+    </Member>
+    <Member moniker="6-GT3-155" >
+      <Size>6GT3 x 465</Size>
+      <Width>6</Width>
+      <Teeth>155</Teeth>
+    </Member>
+    <Member moniker="6-GT3-156" >
+      <Size>6GT3 x 468</Size>
+      <Width>6</Width>
+      <Teeth>156</Teeth>
+    </Member>
+    <Member moniker="6-GT3-160" >
+      <Size>6GT3 x 480</Size>
+      <Width>6</Width>
+      <Teeth>160</Teeth>
+    </Member>
+    <Member moniker="6-GT3-162" >
+      <Size>6GT3 x 486</Size>
+      <Width>6</Width>
+      <Teeth>162</Teeth>
+    </Member>
+    <Member moniker="6-GT3-167" >
+      <Size>6GT3 x 501</Size>
+      <Width>6</Width>
+      <Teeth>167</Teeth>
+    </Member>
+    <Member moniker="6-GT3-170" >
+      <Size>6GT3 x 510</Size>
+      <Width>6</Width>
+      <Teeth>170</Teeth>
+    </Member>
+    <Member moniker="6-GT3-171" >
+      <Size>6GT3 x 513</Size>
+      <Width>6</Width>
+      <Teeth>171</Teeth>
+    </Member>
+    <Member moniker="6-GT3-177" >
+      <Size>6GT3 x 531</Size>
+      <Width>6</Width>
+      <Teeth>177</Teeth>
+    </Member>
+    <Member moniker="6-GT3-180" >
+      <Size>6GT3 x 540</Size>
+      <Width>6</Width>
+      <Teeth>180</Teeth>
+    </Member>
+    <Member moniker="6-GT3-188" >
+      <Size>6GT3 x 564</Size>
+      <Width>6</Width>
+      <Teeth>188</Teeth>
+    </Member>
+    <Member moniker="6-GT3-200" >
+      <Size>6GT3 x 600</Size>
+      <Width>6</Width>
+      <Teeth>200</Teeth>
+    </Member>
+    <Member moniker="6-GT3-202" >
+      <Size>6GT3 x 606</Size>
+      <Width>6</Width>
+      <Teeth>202</Teeth>
+    </Member>
+    <Member moniker="6-GT3-212" >
+      <Size>6GT3 x 636</Size>
+      <Width>6</Width>
+      <Teeth>212</Teeth>
+    </Member>
+    <Member moniker="6-GT3-220" >
+      <Size>6GT3 x 660</Size>
+      <Width>6</Width>
+      <Teeth>220</Teeth>
+    </Member>
+    <Member moniker="6-GT3-223" >
+      <Size>6GT3 x 669</Size>
+      <Width>6</Width>
+      <Teeth>223</Teeth>
+    </Member>
+    <Member moniker="6-GT3-237" >
+      <Size>6GT3 x 711</Size>
+      <Width>6</Width>
+      <Teeth>237</Teeth>
+    </Member>
+    <Member moniker="6-GT3-246" >
+      <Size>6GT3 x 738</Size>
+      <Width>6</Width>
+      <Teeth>246</Teeth>
+    </Member>
+    <Member moniker="6-GT3-250" >
+      <Size>6GT3 x 750</Size>
+      <Width>6</Width>
+      <Teeth>250</Teeth>
+    </Member>
+    <Member moniker="6-GT3-252" >
+      <Size>6GT3 x 756</Size>
+      <Width>6</Width>
+      <Teeth>252</Teeth>
+    </Member>
+    <Member moniker="6-GT3-260" >
+      <Size>6GT3 x 780</Size>
+      <Width>6</Width>
+      <Teeth>260</Teeth>
+    </Member>
+    <Member moniker="6-GT3-271" >
+      <Size>6GT3 x 813</Size>
+      <Width>6</Width>
+      <Teeth>271</Teeth>
+    </Member>
+    <Member moniker="6-GT3-280" >
+      <Size>6GT3 x 840</Size>
+      <Width>6</Width>
+      <Teeth>280</Teeth>
+    </Member>
+    <Member moniker="6-GT3-284" >
+      <Size>6GT3 x 852</Size>
+      <Width>6</Width>
+      <Teeth>284</Teeth>
+    </Member>
+    <Member moniker="6-GT3-285" >
+      <Size>6GT3 x 855</Size>
+      <Width>6</Width>
+      <Teeth>285</Teeth>
+    </Member>
+    <Member moniker="6-GT3-291" >
+      <Size>6GT3 x 873</Size>
+      <Width>6</Width>
+      <Teeth>291</Teeth>
+    </Member>
+    <Member moniker="6-GT3-300" >
+      <Size>6GT3 x 900</Size>
+      <Width>6</Width>
+      <Teeth>300</Teeth>
+    </Member>
+    <Member moniker="6-GT3-313" >
+      <Size>6GT3 x 939</Size>
+      <Width>6</Width>
+      <Teeth>313</Teeth>
+    </Member>
+    <Member moniker="6-GT3-320" >
+      <Size>6GT3 x 960</Size>
+      <Width>6</Width>
+      <Teeth>320</Teeth>
+    </Member>
+    <Member moniker="6-GT3-322" >
+      <Size>6GT3 x 966</Size>
+      <Width>6</Width>
+      <Teeth>322</Teeth>
+    </Member>
+    <Member moniker="6-GT3-335" >
+      <Size>6GT3 x 1005</Size>
+      <Width>6</Width>
+      <Teeth>335</Teeth>
+    </Member>
+    <Member moniker="6-GT3-342" >
+      <Size>6GT3 x 1026</Size>
+      <Width>6</Width>
+      <Teeth>342</Teeth>
+    </Member>
+    <Member moniker="6-GT3-354" >
+      <Size>6GT3 x 1062</Size>
+      <Width>6</Width>
+      <Teeth>354</Teeth>
+    </Member>
+    <Member moniker="6-GT3-367" >
+      <Size>6GT3 x 1101</Size>
+      <Width>6</Width>
+      <Teeth>367</Teeth>
+    </Member>
+    <Member moniker="6-GT3-380" >
+      <Size>6GT3 x 1140</Size>
+      <Width>6</Width>
+      <Teeth>380</Teeth>
+    </Member>
+    <Member moniker="6-GT3-397" >
+      <Size>6GT3 x 1191</Size>
+      <Width>6</Width>
+      <Teeth>397</Teeth>
+    </Member>
+    <Member moniker="6-GT3-420" >
+      <Size>6GT3 x 1260</Size>
+      <Width>6</Width>
+      <Teeth>420</Teeth>
+    </Member>
+    <Member moniker="6-GT3-434" >
+      <Size>6GT3 x 1302</Size>
+      <Width>6</Width>
+      <Teeth>434</Teeth>
+    </Member>
+    <Member moniker="6-GT3-450" >
+      <Size>6GT3 x 1350</Size>
+      <Width>6</Width>
+      <Teeth>450</Teeth>
+    </Member>
+    <Member moniker="6-GT3-474" >
+      <Size>6GT3 x 1422</Size>
+      <Width>6</Width>
+      <Teeth>474</Teeth>
+    </Member>
+    <Member moniker="6-GT3-500" >
+      <Size>6GT3 x 1500</Size>
+      <Width>6</Width>
+      <Teeth>500</Teeth>
+    </Member>
+    <Member moniker="6-GT3-532" >
+      <Size>6GT3 x 1596</Size>
+      <Width>6</Width>
+      <Teeth>532</Teeth>
+    </Member>
+    <Member moniker="6-GT3-600" >
+      <Size>6GT3 x 1800</Size>
+      <Width>6</Width>
+      <Teeth>600</Teeth>
+    </Member>
+    <Member moniker="9-GT3-37" >
+      <Size>9GT3 x 111</Size>
+      <Width>9</Width>
+      <Teeth>37</Teeth>
+    </Member>
+    <Member moniker="9-GT3-40" >
+      <Size>9GT3 x 120</Size>
+      <Width>9</Width>
+      <Teeth>40</Teeth>
+    </Member>
+    <Member moniker="9-GT3-47" >
+      <Size>9GT3 x 141</Size>
+      <Width>9</Width>
+      <Teeth>47</Teeth>
+    </Member>
+    <Member moniker="9-GT3-50" >
+      <Size>9GT3 x 150</Size>
+      <Width>9</Width>
+      <Teeth>50</Teeth>
+    </Member>
+    <Member moniker="9-GT3-58" >
+      <Size>9GT3 x 174</Size>
+      <Width>9</Width>
+      <Teeth>58</Teeth>
+    </Member>
+    <Member moniker="9-GT3-60" >
+      <Size>9GT3 x 180</Size>
+      <Width>9</Width>
+      <Teeth>60</Teeth>
+    </Member>
+    <Member moniker="9-GT3-67" >
+      <Size>9GT3 x 201</Size>
+      <Width>9</Width>
+      <Teeth>67</Teeth>
+    </Member>
+    <Member moniker="9-GT3-69" >
+      <Size>9GT3 x 207</Size>
+      <Width>9</Width>
+      <Teeth>69</Teeth>
+    </Member>
+    <Member moniker="9-GT3-71" >
+      <Size>9GT3 x 213</Size>
+      <Width>9</Width>
+      <Teeth>71</Teeth>
+    </Member>
+    <Member moniker="9-GT3-75" >
+      <Size>9GT3 x 225</Size>
+      <Width>9</Width>
+      <Teeth>75</Teeth>
+    </Member>
+    <Member moniker="9-GT3-81" >
+      <Size>9GT3 x 243</Size>
+      <Width>9</Width>
+      <Teeth>81</Teeth>
+    </Member>
+    <Member moniker="9-GT3-82" >
+      <Size>9GT3 x 246</Size>
+      <Width>9</Width>
+      <Teeth>82</Teeth>
+    </Member>
+    <Member moniker="9-GT3-84" >
+      <Size>9GT3 x 252</Size>
+      <Width>9</Width>
+      <Teeth>84</Teeth>
+    </Member>
+    <Member moniker="9-GT3-88" >
+      <Size>9GT3 x 264</Size>
+      <Width>9</Width>
+      <Teeth>88</Teeth>
+    </Member>
+    <Member moniker="9-GT3-89" >
+      <Size>9GT3 x 267</Size>
+      <Width>9</Width>
+      <Teeth>89</Teeth>
+    </Member>
+    <Member moniker="9-GT3-92" >
+      <Size>9GT3 x 276</Size>
+      <Width>9</Width>
+      <Teeth>92</Teeth>
+    </Member>
+    <Member moniker="9-GT3-95" >
+      <Size>9GT3 x 285</Size>
+      <Width>9</Width>
+      <Teeth>95</Teeth>
+    </Member>
+    <Member moniker="9-GT3-97" >
+      <Size>9GT3 x 291</Size>
+      <Width>9</Width>
+      <Teeth>97</Teeth>
+    </Member>
+    <Member moniker="9-GT3-98" >
+      <Size>9GT3 x 294</Size>
+      <Width>9</Width>
+      <Teeth>98</Teeth>
+    </Member>
+    <Member moniker="9-GT3-100" >
+      <Size>9GT3 x 300</Size>
+      <Width>9</Width>
+      <Teeth>100</Teeth>
+    </Member>
+    <Member moniker="9-GT3-106" >
+      <Size>9GT3 x 318</Size>
+      <Width>9</Width>
+      <Teeth>106</Teeth>
+    </Member>
+    <Member moniker="9-GT3-107" >
+      <Size>9GT3 x 321</Size>
+      <Width>9</Width>
+      <Teeth>107</Teeth>
+    </Member>
+    <Member moniker="9-GT3-110" >
+      <Size>9GT3 x 330</Size>
+      <Width>9</Width>
+      <Teeth>110</Teeth>
+    </Member>
+    <Member moniker="9-GT3-113" >
+      <Size>9GT3 x 339</Size>
+      <Width>9</Width>
+      <Teeth>113</Teeth>
+    </Member>
+    <Member moniker="9-GT3-115" >
+      <Size>9GT3 x 345</Size>
+      <Width>9</Width>
+      <Teeth>115</Teeth>
+    </Member>
+    <Member moniker="9-GT3-116" >
+      <Size>9GT3 x 348</Size>
+      <Width>9</Width>
+      <Teeth>116</Teeth>
+    </Member>
+    <Member moniker="9-GT3-117" >
+      <Size>9GT3 x 351</Size>
+      <Width>9</Width>
+      <Teeth>117</Teeth>
+    </Member>
+    <Member moniker="9-GT3-120" >
+      <Size>9GT3 x 360</Size>
+      <Width>9</Width>
+      <Teeth>120</Teeth>
+    </Member>
+    <Member moniker="9-GT3-123" >
+      <Size>9GT3 x 369</Size>
+      <Width>9</Width>
+      <Teeth>123</Teeth>
+    </Member>
+    <Member moniker="9-GT3-125" >
+      <Size>9GT3 x 375</Size>
+      <Width>9</Width>
+      <Teeth>125</Teeth>
+    </Member>
+    <Member moniker="9-GT3-126" >
+      <Size>9GT3 x 378</Size>
+      <Width>9</Width>
+      <Teeth>126</Teeth>
+    </Member>
+    <Member moniker="9-GT3-128" >
+      <Size>9GT3 x 384</Size>
+      <Width>9</Width>
+      <Teeth>128</Teeth>
+    </Member>
+    <Member moniker="9-GT3-130" >
+      <Size>9GT3 x 390</Size>
+      <Width>9</Width>
+      <Teeth>130</Teeth>
+    </Member>
+    <Member moniker="9-GT3-132" >
+      <Size>9GT3 x 396</Size>
+      <Width>9</Width>
+      <Teeth>132</Teeth>
+    </Member>
+    <Member moniker="9-GT3-134" >
+      <Size>9GT3 x 402</Size>
+      <Width>9</Width>
+      <Teeth>134</Teeth>
+    </Member>
+    <Member moniker="9-GT3-137" >
+      <Size>9GT3 x 411</Size>
+      <Width>9</Width>
+      <Teeth>137</Teeth>
+    </Member>
+    <Member moniker="9-GT3-139" >
+      <Size>9GT3 x 417</Size>
+      <Width>9</Width>
+      <Teeth>139</Teeth>
+    </Member>
+    <Member moniker="9-GT3-140" >
+      <Size>9GT3 x 420</Size>
+      <Width>9</Width>
+      <Teeth>140</Teeth>
+    </Member>
+    <Member moniker="9-GT3-144" >
+      <Size>9GT3 x 432</Size>
+      <Width>9</Width>
+      <Teeth>144</Teeth>
+    </Member>
+    <Member moniker="9-GT3-148" >
+      <Size>9GT3 x 444</Size>
+      <Width>9</Width>
+      <Teeth>148</Teeth>
+    </Member>
+    <Member moniker="9-GT3-150" >
+      <Size>9GT3 x 450</Size>
+      <Width>9</Width>
+      <Teeth>150</Teeth>
+    </Member>
+    <Member moniker="9-GT3-155" >
+      <Size>9GT3 x 465</Size>
+      <Width>9</Width>
+      <Teeth>155</Teeth>
+    </Member>
+    <Member moniker="9-GT3-156" >
+      <Size>9GT3 x 468</Size>
+      <Width>9</Width>
+      <Teeth>156</Teeth>
+    </Member>
+    <Member moniker="9-GT3-160" >
+      <Size>9GT3 x 480</Size>
+      <Width>9</Width>
+      <Teeth>160</Teeth>
+    </Member>
+    <Member moniker="9-GT3-162" >
+      <Size>9GT3 x 486</Size>
+      <Width>9</Width>
+      <Teeth>162</Teeth>
+    </Member>
+    <Member moniker="9-GT3-167" >
+      <Size>9GT3 x 501</Size>
+      <Width>9</Width>
+      <Teeth>167</Teeth>
+    </Member>
+    <Member moniker="9-GT3-170" >
+      <Size>9GT3 x 510</Size>
+      <Width>9</Width>
+      <Teeth>170</Teeth>
+    </Member>
+    <Member moniker="9-GT3-171" >
+      <Size>9GT3 x 513</Size>
+      <Width>9</Width>
+      <Teeth>171</Teeth>
+    </Member>
+    <Member moniker="9-GT3-177" >
+      <Size>9GT3 x 531</Size>
+      <Width>9</Width>
+      <Teeth>177</Teeth>
+    </Member>
+    <Member moniker="9-GT3-180" >
+      <Size>9GT3 x 540</Size>
+      <Width>9</Width>
+      <Teeth>180</Teeth>
+    </Member>
+    <Member moniker="9-GT3-188" >
+      <Size>9GT3 x 564</Size>
+      <Width>9</Width>
+      <Teeth>188</Teeth>
+    </Member>
+    <Member moniker="9-GT3-200" >
+      <Size>9GT3 x 600</Size>
+      <Width>9</Width>
+      <Teeth>200</Teeth>
+    </Member>
+    <Member moniker="9-GT3-202" >
+      <Size>9GT3 x 606</Size>
+      <Width>9</Width>
+      <Teeth>202</Teeth>
+    </Member>
+    <Member moniker="9-GT3-212" >
+      <Size>9GT3 x 636</Size>
+      <Width>9</Width>
+      <Teeth>212</Teeth>
+    </Member>
+    <Member moniker="9-GT3-220" >
+      <Size>9GT3 x 660</Size>
+      <Width>9</Width>
+      <Teeth>220</Teeth>
+    </Member>
+    <Member moniker="9-GT3-223" >
+      <Size>9GT3 x 669</Size>
+      <Width>9</Width>
+      <Teeth>223</Teeth>
+    </Member>
+    <Member moniker="9-GT3-237" >
+      <Size>9GT3 x 711</Size>
+      <Width>9</Width>
+      <Teeth>237</Teeth>
+    </Member>
+    <Member moniker="9-GT3-246" >
+      <Size>9GT3 x 738</Size>
+      <Width>9</Width>
+      <Teeth>246</Teeth>
+    </Member>
+    <Member moniker="9-GT3-250" >
+      <Size>9GT3 x 750</Size>
+      <Width>9</Width>
+      <Teeth>250</Teeth>
+    </Member>
+    <Member moniker="9-GT3-252" >
+      <Size>9GT3 x 756</Size>
+      <Width>9</Width>
+      <Teeth>252</Teeth>
+    </Member>
+    <Member moniker="9-GT3-260" >
+      <Size>9GT3 x 780</Size>
+      <Width>9</Width>
+      <Teeth>260</Teeth>
+    </Member>
+    <Member moniker="9-GT3-271" >
+      <Size>9GT3 x 813</Size>
+      <Width>9</Width>
+      <Teeth>271</Teeth>
+    </Member>
+    <Member moniker="9-GT3-280" >
+      <Size>9GT3 x 840</Size>
+      <Width>9</Width>
+      <Teeth>280</Teeth>
+    </Member>
+    <Member moniker="9-GT3-284" >
+      <Size>9GT3 x 852</Size>
+      <Width>9</Width>
+      <Teeth>284</Teeth>
+    </Member>
+    <Member moniker="9-GT3-285" >
+      <Size>9GT3 x 855</Size>
+      <Width>9</Width>
+      <Teeth>285</Teeth>
+    </Member>
+    <Member moniker="9-GT3-291" >
+      <Size>9GT3 x 873</Size>
+      <Width>9</Width>
+      <Teeth>291</Teeth>
+    </Member>
+    <Member moniker="9-GT3-300" >
+      <Size>9GT3 x 900</Size>
+      <Width>9</Width>
+      <Teeth>300</Teeth>
+    </Member>
+    <Member moniker="9-GT3-313" >
+      <Size>9GT3 x 939</Size>
+      <Width>9</Width>
+      <Teeth>313</Teeth>
+    </Member>
+    <Member moniker="9-GT3-320" >
+      <Size>9GT3 x 960</Size>
+      <Width>9</Width>
+      <Teeth>320</Teeth>
+    </Member>
+    <Member moniker="9-GT3-322" >
+      <Size>9GT3 x 966</Size>
+      <Width>9</Width>
+      <Teeth>322</Teeth>
+    </Member>
+    <Member moniker="9-GT3-335" >
+      <Size>9GT3 x 1005</Size>
+      <Width>9</Width>
+      <Teeth>335</Teeth>
+    </Member>
+    <Member moniker="9-GT3-342" >
+      <Size>9GT3 x 1026</Size>
+      <Width>9</Width>
+      <Teeth>342</Teeth>
+    </Member>
+    <Member moniker="9-GT3-354" >
+      <Size>9GT3 x 1062</Size>
+      <Width>9</Width>
+      <Teeth>354</Teeth>
+    </Member>
+    <Member moniker="9-GT3-367" >
+      <Size>9GT3 x 1101</Size>
+      <Width>9</Width>
+      <Teeth>367</Teeth>
+    </Member>
+    <Member moniker="9-GT3-380" >
+      <Size>9GT3 x 1140</Size>
+      <Width>9</Width>
+      <Teeth>380</Teeth>
+    </Member>
+    <Member moniker="9-GT3-397" >
+      <Size>9GT3 x 1191</Size>
+      <Width>9</Width>
+      <Teeth>397</Teeth>
+    </Member>
+    <Member moniker="9-GT3-420" >
+      <Size>9GT3 x 1260</Size>
+      <Width>9</Width>
+      <Teeth>420</Teeth>
+    </Member>
+    <Member moniker="9-GT3-434" >
+      <Size>9GT3 x 1302</Size>
+      <Width>9</Width>
+      <Teeth>434</Teeth>
+    </Member>
+    <Member moniker="9-GT3-450" >
+      <Size>9GT3 x 1350</Size>
+      <Width>9</Width>
+      <Teeth>450</Teeth>
+    </Member>
+    <Member moniker="9-GT3-474" >
+      <Size>9GT3 x 1422</Size>
+      <Width>9</Width>
+      <Teeth>474</Teeth>
+    </Member>
+    <Member moniker="9-GT3-500" >
+      <Size>9GT3 x 1500</Size>
+      <Width>9</Width>
+      <Teeth>500</Teeth>
+    </Member>
+    <Member moniker="9-GT3-532" >
+      <Size>9GT3 x 1596</Size>
+      <Width>9</Width>
+      <Teeth>532</Teeth>
+    </Member>
+    <Member moniker="9-GT3-600" >
+      <Size>9GT3 x 1800</Size>
+      <Width>9</Width>
+      <Teeth>600</Teeth>
+    </Member>
+    <Member moniker="15-GT3-37" >
+      <Size>15GT3 x 111</Size>
+      <Width>15</Width>
+      <Teeth>37</Teeth>
+    </Member>
+    <Member moniker="15-GT3-40" >
+      <Size>15GT3 x 120</Size>
+      <Width>15</Width>
+      <Teeth>40</Teeth>
+    </Member>
+    <Member moniker="15-GT3-47" >
+      <Size>15GT3 x 141</Size>
+      <Width>15</Width>
+      <Teeth>47</Teeth>
+    </Member>
+    <Member moniker="15-GT3-50" >
+      <Size>15GT3 x 150</Size>
+      <Width>15</Width>
+      <Teeth>50</Teeth>
+    </Member>
+    <Member moniker="15-GT3-58" >
+      <Size>15GT3 x 174</Size>
+      <Width>15</Width>
+      <Teeth>58</Teeth>
+    </Member>
+    <Member moniker="15-GT3-60" >
+      <Size>15GT3 x 180</Size>
+      <Width>15</Width>
+      <Teeth>60</Teeth>
+    </Member>
+    <Member moniker="15-GT3-67" >
+      <Size>15GT3 x 201</Size>
+      <Width>15</Width>
+      <Teeth>67</Teeth>
+    </Member>
+    <Member moniker="15-GT3-69" >
+      <Size>15GT3 x 207</Size>
+      <Width>15</Width>
+      <Teeth>69</Teeth>
+    </Member>
+    <Member moniker="15-GT3-71" >
+      <Size>15GT3 x 213</Size>
+      <Width>15</Width>
+      <Teeth>71</Teeth>
+    </Member>
+    <Member moniker="15-GT3-75" >
+      <Size>15GT3 x 225</Size>
+      <Width>15</Width>
+      <Teeth>75</Teeth>
+    </Member>
+    <Member moniker="15-GT3-81" >
+      <Size>15GT3 x 243</Size>
+      <Width>15</Width>
+      <Teeth>81</Teeth>
+    </Member>
+    <Member moniker="15-GT3-82" >
+      <Size>15GT3 x 246</Size>
+      <Width>15</Width>
+      <Teeth>82</Teeth>
+    </Member>
+    <Member moniker="15-GT3-84" >
+      <Size>15GT3 x 252</Size>
+      <Width>15</Width>
+      <Teeth>84</Teeth>
+    </Member>
+    <Member moniker="15-GT3-88" >
+      <Size>15GT3 x 264</Size>
+      <Width>15</Width>
+      <Teeth>88</Teeth>
+    </Member>
+    <Member moniker="15-GT3-89" >
+      <Size>15GT3 x 267</Size>
+      <Width>15</Width>
+      <Teeth>89</Teeth>
+    </Member>
+    <Member moniker="15-GT3-92" >
+      <Size>15GT3 x 276</Size>
+      <Width>15</Width>
+      <Teeth>92</Teeth>
+    </Member>
+    <Member moniker="15-GT3-95" >
+      <Size>15GT3 x 285</Size>
+      <Width>15</Width>
+      <Teeth>95</Teeth>
+    </Member>
+    <Member moniker="15-GT3-97" >
+      <Size>15GT3 x 291</Size>
+      <Width>15</Width>
+      <Teeth>97</Teeth>
+    </Member>
+    <Member moniker="15-GT3-98" >
+      <Size>15GT3 x 294</Size>
+      <Width>15</Width>
+      <Teeth>98</Teeth>
+    </Member>
+    <Member moniker="15-GT3-100" >
+      <Size>15GT3 x 300</Size>
+      <Width>15</Width>
+      <Teeth>100</Teeth>
+    </Member>
+    <Member moniker="15-GT3-106" >
+      <Size>15GT3 x 318</Size>
+      <Width>15</Width>
+      <Teeth>106</Teeth>
+    </Member>
+    <Member moniker="15-GT3-107" >
+      <Size>15GT3 x 321</Size>
+      <Width>15</Width>
+      <Teeth>107</Teeth>
+    </Member>
+    <Member moniker="15-GT3-110" >
+      <Size>15GT3 x 330</Size>
+      <Width>15</Width>
+      <Teeth>110</Teeth>
+    </Member>
+    <Member moniker="15-GT3-113" >
+      <Size>15GT3 x 339</Size>
+      <Width>15</Width>
+      <Teeth>113</Teeth>
+    </Member>
+    <Member moniker="15-GT3-115" >
+      <Size>15GT3 x 345</Size>
+      <Width>15</Width>
+      <Teeth>115</Teeth>
+    </Member>
+    <Member moniker="15-GT3-116" >
+      <Size>15GT3 x 348</Size>
+      <Width>15</Width>
+      <Teeth>116</Teeth>
+    </Member>
+    <Member moniker="15-GT3-117" >
+      <Size>15GT3 x 351</Size>
+      <Width>15</Width>
+      <Teeth>117</Teeth>
+    </Member>
+    <Member moniker="15-GT3-120" >
+      <Size>15GT3 x 360</Size>
+      <Width>15</Width>
+      <Teeth>120</Teeth>
+    </Member>
+    <Member moniker="15-GT3-123" >
+      <Size>15GT3 x 369</Size>
+      <Width>15</Width>
+      <Teeth>123</Teeth>
+    </Member>
+    <Member moniker="15-GT3-125" >
+      <Size>15GT3 x 375</Size>
+      <Width>15</Width>
+      <Teeth>125</Teeth>
+    </Member>
+    <Member moniker="15-GT3-126" >
+      <Size>15GT3 x 378</Size>
+      <Width>15</Width>
+      <Teeth>126</Teeth>
+    </Member>
+    <Member moniker="15-GT3-128" >
+      <Size>15GT3 x 384</Size>
+      <Width>15</Width>
+      <Teeth>128</Teeth>
+    </Member>
+    <Member moniker="15-GT3-130" >
+      <Size>15GT3 x 390</Size>
+      <Width>15</Width>
+      <Teeth>130</Teeth>
+    </Member>
+    <Member moniker="15-GT3-132" >
+      <Size>15GT3 x 396</Size>
+      <Width>15</Width>
+      <Teeth>132</Teeth>
+    </Member>
+    <Member moniker="15-GT3-134" >
+      <Size>15GT3 x 402</Size>
+      <Width>15</Width>
+      <Teeth>134</Teeth>
+    </Member>
+    <Member moniker="15-GT3-137" >
+      <Size>15GT3 x 411</Size>
+      <Width>15</Width>
+      <Teeth>137</Teeth>
+    </Member>
+    <Member moniker="15-GT3-139" >
+      <Size>15GT3 x 417</Size>
+      <Width>15</Width>
+      <Teeth>139</Teeth>
+    </Member>
+    <Member moniker="15-GT3-140" >
+      <Size>15GT3 x 420</Size>
+      <Width>15</Width>
+      <Teeth>140</Teeth>
+    </Member>
+    <Member moniker="15-GT3-144" >
+      <Size>15GT3 x 432</Size>
+      <Width>15</Width>
+      <Teeth>144</Teeth>
+    </Member>
+    <Member moniker="15-GT3-148" >
+      <Size>15GT3 x 444</Size>
+      <Width>15</Width>
+      <Teeth>148</Teeth>
+    </Member>
+    <Member moniker="15-GT3-150" >
+      <Size>15GT3 x 450</Size>
+      <Width>15</Width>
+      <Teeth>150</Teeth>
+    </Member>
+    <Member moniker="15-GT3-155" >
+      <Size>15GT3 x 465</Size>
+      <Width>15</Width>
+      <Teeth>155</Teeth>
+    </Member>
+    <Member moniker="15-GT3-156" >
+      <Size>15GT3 x 468</Size>
+      <Width>15</Width>
+      <Teeth>156</Teeth>
+    </Member>
+    <Member moniker="15-GT3-160" >
+      <Size>15GT3 x 480</Size>
+      <Width>15</Width>
+      <Teeth>160</Teeth>
+    </Member>
+    <Member moniker="15-GT3-162" >
+      <Size>15GT3 x 486</Size>
+      <Width>15</Width>
+      <Teeth>162</Teeth>
+    </Member>
+    <Member moniker="15-GT3-167" >
+      <Size>15GT3 x 501</Size>
+      <Width>15</Width>
+      <Teeth>167</Teeth>
+    </Member>
+    <Member moniker="15-GT3-170" >
+      <Size>15GT3 x 510</Size>
+      <Width>15</Width>
+      <Teeth>170</Teeth>
+    </Member>
+    <Member moniker="15-GT3-171" >
+      <Size>15GT3 x 513</Size>
+      <Width>15</Width>
+      <Teeth>171</Teeth>
+    </Member>
+    <Member moniker="15-GT3-177" >
+      <Size>15GT3 x 531</Size>
+      <Width>15</Width>
+      <Teeth>177</Teeth>
+    </Member>
+    <Member moniker="15-GT3-180" >
+      <Size>15GT3 x 540</Size>
+      <Width>15</Width>
+      <Teeth>180</Teeth>
+    </Member>
+    <Member moniker="15-GT3-188" >
+      <Size>15GT3 x 564</Size>
+      <Width>15</Width>
+      <Teeth>188</Teeth>
+    </Member>
+    <Member moniker="15-GT3-200" >
+      <Size>15GT3 x 600</Size>
+      <Width>15</Width>
+      <Teeth>200</Teeth>
+    </Member>
+    <Member moniker="15-GT3-202" >
+      <Size>15GT3 x 606</Size>
+      <Width>15</Width>
+      <Teeth>202</Teeth>
+    </Member>
+    <Member moniker="15-GT3-212" >
+      <Size>15GT3 x 636</Size>
+      <Width>15</Width>
+      <Teeth>212</Teeth>
+    </Member>
+    <Member moniker="15-GT3-220" >
+      <Size>15GT3 x 660</Size>
+      <Width>15</Width>
+      <Teeth>220</Teeth>
+    </Member>
+    <Member moniker="15-GT3-223" >
+      <Size>15GT3 x 669</Size>
+      <Width>15</Width>
+      <Teeth>223</Teeth>
+    </Member>
+    <Member moniker="15-GT3-237" >
+      <Size>15GT3 x 711</Size>
+      <Width>15</Width>
+      <Teeth>237</Teeth>
+    </Member>
+    <Member moniker="15-GT3-246" >
+      <Size>15GT3 x 738</Size>
+      <Width>15</Width>
+      <Teeth>246</Teeth>
+    </Member>
+    <Member moniker="15-GT3-250" >
+      <Size>15GT3 x 750</Size>
+      <Width>15</Width>
+      <Teeth>250</Teeth>
+    </Member>
+    <Member moniker="15-GT3-252" >
+      <Size>15GT3 x 756</Size>
+      <Width>15</Width>
+      <Teeth>252</Teeth>
+    </Member>
+    <Member moniker="15-GT3-260" >
+      <Size>15GT3 x 780</Size>
+      <Width>15</Width>
+      <Teeth>260</Teeth>
+    </Member>
+    <Member moniker="15-GT3-271" >
+      <Size>15GT3 x 813</Size>
+      <Width>15</Width>
+      <Teeth>271</Teeth>
+    </Member>
+    <Member moniker="15-GT3-280" >
+      <Size>15GT3 x 840</Size>
+      <Width>15</Width>
+      <Teeth>280</Teeth>
+    </Member>
+    <Member moniker="15-GT3-284" >
+      <Size>15GT3 x 852</Size>
+      <Width>15</Width>
+      <Teeth>284</Teeth>
+    </Member>
+    <Member moniker="15-GT3-285" >
+      <Size>15GT3 x 855</Size>
+      <Width>15</Width>
+      <Teeth>285</Teeth>
+    </Member>
+    <Member moniker="15-GT3-291" >
+      <Size>15GT3 x 873</Size>
+      <Width>15</Width>
+      <Teeth>291</Teeth>
+    </Member>
+    <Member moniker="15-GT3-300" >
+      <Size>15GT3 x 900</Size>
+      <Width>15</Width>
+      <Teeth>300</Teeth>
+    </Member>
+    <Member moniker="15-GT3-313" >
+      <Size>15GT3 x 939</Size>
+      <Width>15</Width>
+      <Teeth>313</Teeth>
+    </Member>
+    <Member moniker="15-GT3-320" >
+      <Size>15GT3 x 960</Size>
+      <Width>15</Width>
+      <Teeth>320</Teeth>
+    </Member>
+    <Member moniker="15-GT3-322" >
+      <Size>15GT3 x 966</Size>
+      <Width>15</Width>
+      <Teeth>322</Teeth>
+    </Member>
+    <Member moniker="15-GT3-335" >
+      <Size>15GT3 x 1005</Size>
+      <Width>15</Width>
+      <Teeth>335</Teeth>
+    </Member>
+    <Member moniker="15-GT3-342" >
+      <Size>15GT3 x 1026</Size>
+      <Width>15</Width>
+      <Teeth>342</Teeth>
+    </Member>
+    <Member moniker="15-GT3-354" >
+      <Size>15GT3 x 1062</Size>
+      <Width>15</Width>
+      <Teeth>354</Teeth>
+    </Member>
+    <Member moniker="15-GT3-367" >
+      <Size>15GT3 x 1101</Size>
+      <Width>15</Width>
+      <Teeth>367</Teeth>
+    </Member>
+    <Member moniker="15-GT3-380" >
+      <Size>15GT3 x 1140</Size>
+      <Width>15</Width>
+      <Teeth>380</Teeth>
+    </Member>
+    <Member moniker="15-GT3-397" >
+      <Size>15GT3 x 1191</Size>
+      <Width>15</Width>
+      <Teeth>397</Teeth>
+    </Member>
+    <Member moniker="15-GT3-420" >
+      <Size>15GT3 x 1260</Size>
+      <Width>15</Width>
+      <Teeth>420</Teeth>
+    </Member>
+    <Member moniker="15-GT3-434" >
+      <Size>15GT3 x 1302</Size>
+      <Width>15</Width>
+      <Teeth>434</Teeth>
+    </Member>
+    <Member moniker="15-GT3-450" >
+      <Size>15GT3 x 1350</Size>
+      <Width>15</Width>
+      <Teeth>450</Teeth>
+    </Member>
+    <Member moniker="15-GT3-474" >
+      <Size>15GT3 x 1422</Size>
+      <Width>15</Width>
+      <Teeth>474</Teeth>
+    </Member>
+    <Member moniker="15-GT3-500" >
+      <Size>15GT3 x 1500</Size>
+      <Width>15</Width>
+      <Teeth>500</Teeth>
+    </Member>
+    <Member moniker="15-GT3-532" >
+      <Size>15GT3 x 1596</Size>
+      <Width>15</Width>
+      <Teeth>532</Teeth>
+    </Member>
+    <Member moniker="15-GT3-600" >
+      <Size>15GT3 x 1800</Size>
+      <Width>15</Width>
+      <Teeth>600</Teeth>
+    </Member>
+  </Members>
+</CustomFamily>
